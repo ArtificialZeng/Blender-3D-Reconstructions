@@ -12,3 +12,5 @@
 *.png binary
 *.jpg binary
 *.gz binary
+**/source/series.json linguist-generated=true
+**/source/viewer/package-lock.json linguist-generated=true
