@@ -1,0 +1,4 @@
+3.6 seconds; DOP853 peak deg 0.391440865347431 max abs discrepancy deg 1.6756295477067755e-07
+0.24 seconds; DOP853 peak deg 10.278412745709874 max abs discrepancy deg 0.0001553445326027969
+Sampled transforms 576 max delta deg 1.3887330448658641e-05
+Missing external resources []
